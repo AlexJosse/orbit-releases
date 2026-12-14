@@ -12,7 +12,7 @@ Official installers of **Kyvo**, the fast, lightweight media center for Windows.
 - Chaque version fournit ses sommes SHA-256 (`SHA256SUMS.txt`). / Each release ships its SHA-256
   checksums (`SHA256SUMS.txt`).
 
-Kyvo est un logiciel propriétaire (le code source n'est pas public). Les composants tiers et leurs
+Kyvo est un logiciel propriétaire. Les composants tiers et leurs
 licences sont listés dans l'app (Réglages › À propos › Licences).
 
 Kyvo is proprietary software (the source code is not public). Third-party components and their
